@@ -1,5 +1,7 @@
 # astrbot_plugin_qzone_promax · QQ动态ProMax
 
+> **English summary:** astrbot_plugin_qzone_promax is a GPL-3.0 AstrBot plugin that merges QQ Zone commenting and posting into one plugin. It adds exact-text commenting (the bot posts what the owner said, verbatim), context-aware smart comments, autonomous nested-reply handling with event-driven polling windows to cut API calls and avoid rate-limit bans, manual/scheduled posts, and built-in daily and per-user LLM cost caps that are checked before any model call. It is a derivative of astrbot_plugin_qzone by Zhalslar, reusing its core layer with attribution.
+
 > 给 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 用的 QQ 空间插件。
 > 在原版 `astrbot_plugin_qzone` 的核心层之上重做，把「评论」和「发动态」合并成一个插件，
 > 并加了**防烧钱的限流闸门**——每一档频次都能在后台自己调。
@@ -203,7 +205,7 @@ LLM 工具（bot 可自主调用）：
 
 ## 安装
 
-1. 把整个目录放到 `AstrBot/data/plugins/astrbot_plugin_qzone_pro/`
+1. 把整个目录放到 `AstrBot/data/plugins/astrbot_plugin_qzone_promax/`
 2. 重启 AstrBot，会自动安装 `requirements.txt` 里的依赖
 3. 在插件配置里填：
 
@@ -221,7 +223,7 @@ LLM 工具（bot 可自主调用）：
 ## 目录结构
 
 ```text
-astrbot_plugin_qzone_pro/
+astrbot_plugin_qzone_promax/
 ├── main.py              # Star 入口：命令 + LLM 工具 + 巡检循环
 ├── _conf_schema.json    # 插件配置（含 pro 组）
 ├── metadata.yaml
